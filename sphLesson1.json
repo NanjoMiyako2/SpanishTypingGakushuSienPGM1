@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "es": "Ayer leí el libro en la biblioteca.",
+    "ja": "私は昨日、図書館でその本を読みました。",
+    "words": [
+      { "word": "ayer", "meaning": "昨日" },
+      { "word": "leer", "meaning": "読む（点過去1人称単数: leí）" },
+      { "word": "biblioteca", "meaning": "図書館" }
+    ]
+  },
+  {
+    "id": 2,
+    "es": "Quiero tomar un café por la maññana.",
+    "ja": "私は朝にコーヒーを飲みたいです。",
+    "words": [
+      { "word": "querer", "meaning": "〜したい、欲しい（現在1人称単数: quiero）" },
+      { "word": "tomar", "meaning": "取る、飲む" },
+      { "word": "mañana", "meaning": "朝、明日" }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>スペイン語タイピング練習（下書き）</title>
+
+</head>
+<body>
+  <div id="progress"></div>
+
+  <!-- 1. 訳文 -->
+  <div id="translation" class="translation"></div>
+
+  <hr />
+
+  <!-- 2. 先頭数文字のみ出された原文 -->
+  <div id="targetText"></div>
+
+  <hr />
+
+  <!-- 3. 各単語の意味リスト（Shift + W で表示切替） -->
+  <div id="wordList"></div>
+
+  <button id="next-btn" onclick="goNextLes()">次の文へ</button>
+
+  <div class="controls-guide">
+    操作：小文字で入力 ／ <code>'1'</code>：1文字ヒント ／ <code>'2'</code>：単語リスト表示切替 ／  <code>'3'</code> でñ
+  </div>
+  
+  <hr>
+  レッスンファイル読み込み:<input type="file" id="jsonInput"><br>
+
+  <hr>
+  
+  <script src="typingSph.js"></script>
+</body>
+</html>
